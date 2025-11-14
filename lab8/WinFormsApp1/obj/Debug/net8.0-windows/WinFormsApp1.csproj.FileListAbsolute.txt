@@ -1,0 +1,16 @@
+C:\laboratorni5semestr\KPP\lab8\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.Form1.resources
+C:\laboratorni5semestr\KPP\lab8\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.csproj.GenerateResource.cache
+C:\laboratorni5semestr\KPP\lab8\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\laboratorni5semestr\KPP\lab8\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.AssemblyInfoInputs.cache
+C:\laboratorni5semestr\KPP\lab8\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.AssemblyInfo.cs
+C:\laboratorni5semestr\KPP\lab8\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.csproj.CoreCompileInputs.cache
+C:\laboratorni5semestr\KPP\lab8\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.exe
+C:\laboratorni5semestr\KPP\lab8\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.deps.json
+C:\laboratorni5semestr\KPP\lab8\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.runtimeconfig.json
+C:\laboratorni5semestr\KPP\lab8\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.dll
+C:\laboratorni5semestr\KPP\lab8\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.pdb
+C:\laboratorni5semestr\KPP\lab8\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.dll
+C:\laboratorni5semestr\KPP\lab8\WinFormsApp1\obj\Debug\net8.0-windows\refint\WinFormsApp1.dll
+C:\laboratorni5semestr\KPP\lab8\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.pdb
+C:\laboratorni5semestr\KPP\lab8\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.genruntimeconfig.cache
+C:\laboratorni5semestr\KPP\lab8\WinFormsApp1\obj\Debug\net8.0-windows\ref\WinFormsApp1.dll
